@@ -1,9 +1,9 @@
 # 現在地
 
-2026-12-27 ・ Phase 0 ・ R01〜R03 の13件を[記録済み](docs/research/01-foundations.md)。R04〜R07 の一次調査中。
+2026-12-27 ・ Phase 0 ・ R01〜R07 の一次資料25件を記録済み。R08〜R09 に着手。
 ## 次の一手
 
-[調査設計](docs/research/protocol.md) の R04 から開始。公式資料を確認し、docs/research に対象別の出典、適用条件、示唆を記録する。R01〜R07 は全25件の記録でA段階完了。続いてR08で仮説を絞る。
+[調査設計](docs/research/protocol.md) の R08。READMEの2本の調査記録を読み、比較可能な仮説に絞る。R09では画像更新に近いGEGL、libvips、Halideの差分研究を追加で確認する。
 
 ## 未決
 
