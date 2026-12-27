@@ -1,0 +1,7 @@
+same cumulative=175
+global cumulative=350
+tiles cumulative=525
+dense cumulative=700
+slide cumulative=875
+mixed cumulative=1050
+PASS full_image_checks=3010 mismatches=0

@@ -1,12 +1,12 @@
 # 現在地と再開手順
 
-2026-12-27 JST ・ Phase 0 ・ R13の主要比較を終了。H1採用を保留。[R14](docs/research/09-dispatch.md) の評価手順を固定し、検査実装に着手。
+2026-12-27 JST ・ Phase 0 ・ R13の主要比較を終了。H1採用を保留。[R14](docs/research/09-dispatch.md)  の出力照合に合格。計測へ進む。
 
 ## 最初の5分
 
 1. [共通指示](AGENTS.md) と [直近の記録](LOG.md) を読む。新規なら git clone https://github.com/kajisho5/flux.git で取得し、flux に移動する。既存の作業ツリーでは未保存の変更を保全する。
 2. ルートで python3 research/check_repo.py を実行する。25件のID、相対リンク、有限モデルの出力を確認できる。
-3. [判断記録](docs/research/08-decision.md)と[実測表](research/r13/results/summary.md)を読む。再集計は python3 research/r13/analyze.py research/r13/results/*.csv 。
+3. [R14計画](docs/research/09-dispatch.md)を読み、research/r14のcheck.cppを実行。成功後にbench.cppを条件0から5で実行する。
 
 ## 作業一覧
 
@@ -26,7 +26,7 @@
 
 1. docs/research/09-dispatch.md を作成。R13の固定版を維持し、全設定の出力が等しいケース、一部だけ異なるケース、すべてが異なるケースを定義する。
 2. 切替の未来を参照しない条件で、全処理、遅延ペア表、単純な全域判定と比較する。構築を遅らせる場合に必要な入力・出力の保持費用と、短い操作列での上限を事前に書く。
-3. 全値が混在する負例と、画面表示を伴う実用途の選定を行う。新規性を主張する前に既存の実行時特殊化や索引構築の手法と照合する。実験の続行または棄却と理由を記録する。
+3. [R14計画](docs/research/09-dispatch.md)を読み、research/r14のcheck.cppを実行。成功後にbench.cppを条件0から5で実行する。
 
 ## 未決
 
