@@ -33,3 +33,5 @@ python3 research/check_repo.py
 ```
 
 32,256件の小さなモデル照合で不一致は0件。実機での高速化、新規性、汎用言語が必要かどうかは未確認です。
+
+[反証調査と費用比較](docs/research/07-counterexamples.md)
