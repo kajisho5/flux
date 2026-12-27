@@ -1,12 +1,12 @@
 # 現在地と再開手順
 
-2026-12-27 JST ・ Phase 0 ・ R11完了。R12に着手。
+2026-12-27 JST ・ Phase 0 ・ R12の全画素検査を実行中。R13の計測器を準備済み。
 
 ## 最初の5分
 
 1. [共通指示](AGENTS.md) と [直近の記録](LOG.md) を読む。新規なら git clone https://github.com/kajisho5/flux.git で取得し、flux に移動する。既存の作業ツリーでは未保存の変更を保全する。
 2. ルートで python3 research/check_repo.py を実行する。25件のID、相対リンク、有限モデルの出力を確認できる。
-3. [R11の結論](docs/research/07-counterexamples.md)と[実験条件](docs/research/06-evaluation.md)を読み、まず基準実装と全画素検査を用意する。
+3. [再現手順](research/r13/README.md)に従いcheck.cppでPASSを確認してからbench.cppを実行する。
 
 ## 作業一覧
 
