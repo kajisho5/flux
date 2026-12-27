@@ -17,3 +17,4 @@
 - [R01–R03 言語、コンパイラ、配置最適化の13件](docs/research/01-foundations.md)
 - [R04–R07 グラフ、検証、差分、AIの12件](docs/research/02-execution.md)
 - [R07b Blood・Rattleの実装と比較方法](docs/research/03-blood-rattle.md)
+- [R08–R09 仮説の比較、GEGL・libvipsと類似手法](docs/research/04-neighbors.md)
