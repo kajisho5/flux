@@ -1,0 +1,20 @@
+lifecycle=624
+k=16 input=0 global=0 cumulative_checks=4736
+k=16 input=0 global=1 cumulative_checks=8848
+k=16 input=1 global=0 cumulative_checks=12960
+k=16 input=1 global=1 cumulative_checks=17072
+k=16 input=2 global=0 cumulative_checks=21184
+k=16 input=2 global=1 cumulative_checks=25296
+k=4 input=0 global=0 cumulative_checks=29408
+k=4 input=0 global=1 cumulative_checks=33520
+k=4 input=1 global=0 cumulative_checks=37632
+k=4 input=1 global=1 cumulative_checks=41744
+k=4 input=2 global=0 cumulative_checks=45856
+k=4 input=2 global=1 cumulative_checks=49968
+k=64 input=0 global=0 cumulative_checks=54080
+k=64 input=0 global=1 cumulative_checks=58192
+k=64 input=1 global=0 cumulative_checks=62304
+k=64 input=1 global=1 cumulative_checks=66416
+k=64 input=2 global=0 cumulative_checks=70528
+k=64 input=2 global=1 cumulative_checks=74640
+PASS mismatches=0
