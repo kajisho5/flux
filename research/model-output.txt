@@ -1,0 +1,8 @@
+checks=32256 mismatches=0 reuse_including_identity=18048
+negative_control_stale_summary_has_counterexample=4608
+k=2 pair_bits=1 label_bits=2 presence_bits=256
+k=4 pair_bits=6 label_bits=8 presence_bits=256
+k=8 pair_bits=28 label_bits=24 presence_bits=256
+k=16 pair_bits=120 label_bits=64 presence_bits=256
+k=32 pair_bits=496 label_bits=160 presence_bits=256
+k=64 pair_bits=2016 label_bits=384 presence_bits=256

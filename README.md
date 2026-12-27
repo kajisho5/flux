@@ -18,3 +18,18 @@
 - [R04–R07 グラフ、検証、差分、AIの12件](docs/research/02-execution.md)
 - [R07b Blood・Rattleの実装と比較方法](docs/research/03-blood-rattle.md)
 - [R08–R09 仮説の比較、GEGL・libvipsと類似手法](docs/research/04-neighbors.md)
+- [R10 設定変更時の再利用条件と反例](docs/research/05-hypothesis.md)
+- [比較実験の事前設計](docs/research/06-evaluation.md)
+
+## 最初の仮説
+
+入力が同じでも、設定を変えると普通は計算をやり直します。例えば暗部だけを調整する場合、明るい部分の出力は使い回せます。どの設定の組なら結果が変わらないかを、領域ごとに小さな表で表す方法を検討中です。
+
+Python 3.12 の標準ライブラリで、有限モデルと文書の整合性を確認できます。
+
+```sh
+python3 research/check_model.py
+python3 research/check_repo.py
+```
+
+32,256件の小さなモデル照合で不一致は0件。実機での高速化、新規性、汎用言語が必要かどうかは未確認です。
